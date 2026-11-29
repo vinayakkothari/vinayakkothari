@@ -20,8 +20,8 @@
   <circle cx="64" cy="22" r="6" fill="#27c93f"/>
   <text class="title" x="450" y="26.5" text-anchor="middle">stack.yaml</text>
 
-  <text x="24" y="84" textLength="186" lengthAdjust="spacingAndGlyphs"><tspan class="user">vin@bangalore</tspan><tspan class="path"> ~ </tspan><tspan class="sign">$</tspan></text>
-  <text class="cmd" x="216" y="84">cat stack.yaml</text>
+  <text x="24" y="84" textLength="114" lengthAdjust="spacingAndGlyphs"><tspan class="user">kayaniv</tspan><tspan class="path"> ~ </tspan><tspan class="sign">$</tspan></text>
+  <text class="cmd" x="144" y="84">cat stack.yaml</text>
 
   <text x="24" y="120"><tspan class="key">languages</tspan><tspan class="punct">: [ </tspan><tspan class="val">java</tspan><tspan class="punct">, </tspan><tspan class="val">python</tspan><tspan class="punct">, </tspan><tspan class="val">go</tspan><tspan class="punct">, </tspan><tspan class="val">lua</tspan><tspan class="punct"> ]</tspan></text>
   <text x="24" y="150"><tspan class="key">data</tspan><tspan class="punct">:      [ </tspan><tspan class="val">redis</tspan><tspan class="punct">, </tspan><tspan class="val">polars</tspan><tspan class="punct">, </tspan><tspan class="val">sql</tspan><tspan class="punct"> ]</tspan></text>
