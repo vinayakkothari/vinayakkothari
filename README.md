@@ -31,9 +31,9 @@ One new project every week. Next up is a webhook delivery service in Go.
 
 ### `~/contact`
 
-Open to talking about backend roles, distributed systems or anything in fintech tooling.
+Open to talking about backend roles and distributed systems. I'm also learning my way around fintech tooling, so I'm always up for swapping notes.
 
 <p>
-  <a href="mailto:irkacollege@gmail.com"><img src="https://img.shields.io/badge/email-say_hi-0d1117?style=for-the-badge&logo=gmail&logoColor=34d399" alt="Email"></a>
-  <a href="https://www.linkedin.com/in/vinayak-kothari-34a615181/"><img src="https://img.shields.io/badge/linkedin-connect-0d1117?style=for-the-badge&logo=linkedin&logoColor=34d399" alt="LinkedIn"></a>
+  <a href="mailto:irkacollege@gmail.com"><img src="https://img.shields.io/badge/-Email-161b22?style=for-the-badge&logo=gmail&logoColor=34d399&labelColor=161b22" alt="Email"></a>
+  <a href="https://www.linkedin.com/in/vinayak-kothari-34a615181/"><img src="https://img.shields.io/badge/-LinkedIn-161b22?style=for-the-badge&logo=linkedin&logoColor=34d399&labelColor=161b22" alt="LinkedIn"></a>
 </p>
