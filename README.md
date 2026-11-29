@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/terminal-5052ea59.svg" width="100%" alt="kayaniv terminal. whoami: Vinayak Kothari, backend engineer in Bangalore. Interests: distributed systems, databases, cloud infra, fintech tools. Projects: mergepad, throttle and recon2b. Now: backend engineer, building cloud database infrastructure.">
+  <img src="assets/terminal-b2fe1761.svg" width="100%" alt="kayaniv terminal. whoami: Vinayak Kothari, backend engineer in Bangalore. Interests: distributed systems, databases, cloud infra, fintech tools. Projects: mergepad, throttle and recon2b. Now: backend engineer, building cloud database infrastructure.">
 </p>
 
 I build backend systems that hold up when the numbers get big. I like problems where correctness and speed pull in opposite directions, and I like measuring which one wins. Every project here ships with tests, a benchmark and a section on what breaks at 100x.
