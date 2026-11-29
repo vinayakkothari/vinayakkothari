@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" width="900" height="388" viewBox="0 0 900 388" role="img" aria-labelledby="title desc">
   <title id="title">kayaniv terminal</title>
-  <desc id="desc">Vinayak Kothari, backend engineer in Bangalore. Interests: distributed systems, databases, cloud infra and fintech tools. Projects: throttle and recon2b. Currently an SDE at Tessell building cloud database infrastructure.</desc>
+  <desc id="desc">Vinayak Kothari, backend engineer in Bangalore. Interests: distributed systems, databases, cloud infra and fintech tools. Projects: coming soon. Currently an SDE at Tessell building cloud database infrastructure.</desc>
   <style>
     text { white-space: pre; font-family: ui-monospace, "SF Mono", SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace; font-size: 17px; }
     .title { font-size: 13px; fill: #8b949e; }
@@ -49,7 +49,7 @@
   <!-- 3 -->
   <text class="l" x="24" y="220" textLength="114" lengthAdjust="spacingAndGlyphs" style="animation-delay: 3.5s"><tspan class="user">kayaniv</tspan><tspan class="path"> ~ </tspan><tspan class="sign">$</tspan></text>
   <text class="cmd typed" x="144" y="220" style="--d: 0.7s; --n: 13; animation-delay: 3.7s, 3.7s">ls ~/projects</text>
-  <text class="l out" x="24" y="250" style="animation-delay: 4.7s"><tspan class="dir">throttle/</tspan>    <tspan class="dir">recon2b/</tspan>    <tspan class="dim"># a new one every week</tspan></text>
+  <text class="l out" x="24" y="250" style="animation-delay: 4.7s"><tspan class="dim"># a new one every week</tspan></text>
 
   <!-- 4 -->
   <text class="l" x="24" y="288" textLength="114" lengthAdjust="spacingAndGlyphs" style="animation-delay: 5.2s"><tspan class="user">kayaniv</tspan><tspan class="path"> ~ </tspan><tspan class="sign">$</tspan></text>
