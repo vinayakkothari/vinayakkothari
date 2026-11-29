@@ -12,7 +12,7 @@ I build backend systems that hold up when the numbers get big. I like problems w
 | | Nothing tagged `portfolio` yet | |
 <!-- projects:end -->
 
-One new project every week. Next up is a real-time collaborative editor built on CRDTs.
+One new project every week. Next up is a webhook delivery service in Go.
 
 ### `~/stack`
 
