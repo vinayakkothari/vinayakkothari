@@ -1,0 +1,7 @@
+[
+  {"name": "recon2b", "html_url": "https://github.com/vinayakkothari/recon2b", "description": "Matches a purchase register against GSTR-2B and finds the input tax credit at risk. Built for CA firms who do this by hand every month.", "topics": ["portfolio", "gst"], "fork": false, "archived": false, "created_at": "2026-10-28T12:00:00Z", "headline": "1 million invoices matched in 21 s at 99.98% precision"},
+  {"name": "throttle", "html_url": "https://github.com/vinayakkothari/throttle", "description": "A distributed rate limiter on Redis with client-side token leasing. Plain Java 21, zero dependencies.", "topics": ["portfolio", "redis"], "fork": false, "archived": false, "created_at": "2026-11-11T12:00:00Z", "headline": "550k decisions a second with leasing, and never over the limit"},
+  {"name": "OS-Lab", "html_url": "https://github.com/vinayakkothari/OS-Lab", "description": "5th sem IT lab", "topics": [], "fork": false, "archived": false, "created_at": "2023-08-01T00:00:00Z"},
+  {"name": "Aurora_Hackathon", "html_url": "https://github.com/vinayakkothari/Aurora_Hackathon", "description": null, "topics": ["portfolio"], "fork": true, "archived": false, "created_at": "2024-02-01T00:00:00Z"},
+  {"name": "old-thing", "html_url": "https://github.com/vinayakkothari/old-thing", "description": "x | y", "topics": ["portfolio"], "fork": false, "archived": true, "created_at": "2022-01-01T00:00:00Z"}
+]
