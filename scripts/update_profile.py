@@ -41,7 +41,6 @@ TOPIC = "portfolio"
 START = "<!-- projects:start"
 END = "<!-- projects:end -->"
 LINE_CHARS = 82  # what fits on one terminal line at 17px in a 900px wide image
-COMMENT = "# a new one every week"
 API = "https://api.github.com"
 
 
