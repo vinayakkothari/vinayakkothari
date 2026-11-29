@@ -33,7 +33,7 @@ One new project every week. Next up is a webhook delivery service in Go.
 
 Open to talking about backend roles, distributed systems or anything in fintech tooling.
 
-<!--
-Add your links here and delete this comment, for example
-[LinkedIn](https://www.linkedin.com/in/your-handle) · [Email](mailto:you@example.com)
--->
+<p>
+  <a href="mailto:irkacollege@gmail.com"><img src="https://img.shields.io/badge/email-say_hi-0d1117?style=for-the-badge&logo=gmail&logoColor=34d399" alt="Email"></a>
+  <a href="https://www.linkedin.com/in/vinayak-kothari-34a615181/"><img src="https://img.shields.io/badge/linkedin-connect-0d1117?style=for-the-badge&logo=linkedin&logoColor=34d399" alt="LinkedIn"></a>
+</p>
