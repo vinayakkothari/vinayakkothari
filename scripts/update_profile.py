@@ -113,7 +113,7 @@ def cell(text: str) -> str:
 def project_dirs(projects: list[dict]) -> str:
     """The `ls ~/projects` output, as SVG tspans that fit on one terminal line."""
     names = [f"{r['name']}/" for r in projects]
-    budget = LINE_CHARS - len(COMMENT) - 4
+    budget = LINE_CHARS
     shown: list[str] = []
     used = 0
     for i, n in enumerate(names):
@@ -129,7 +129,6 @@ def project_dirs(projects: list[dict]) -> str:
     for item in shown:
         cls = "dim" if item.startswith("+") else "dir"
         parts.append(f'<tspan class="{cls}">{html.escape(item)}</tspan>')
-    parts.append(f'<tspan class="dim">{COMMENT}</tspan>')
     return "    ".join(parts)
 
 
